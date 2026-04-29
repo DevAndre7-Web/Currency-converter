@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Conversor de Moedas</title>
+  </head>
+  <body>
+    <main>
+      <img src="./img/0b855c3cee7fbceab7a89831e6096fe140b43ca9.gif" alt="">
+      <section>
+        <label class="de" for="" >Converter de</label>
+        <select name="moeda" id="moeda">
+        <option value="BRL">Real Brasileiro</option>
+      </select>
+
+      <label class="de" for="">Converter para</label>
+      <select class="para" name="moeda-para" id="moeda-para">
+        <option value="USD">Dólar Americano</option>
+        <option value="EUR">Euro</option>
+      </select>
+
+      <label for="">Valor</label>
+      <input class="saldo" type="number" placeholder="Valor a ser convertido" />
+      
+      <button>Converter</button>
+      <div class="card">
+        <img class="br" src="./img/brasil.png" alt="">
+        <img class="us" src="./img/Vector.png" alt="">
+        <p class="real">Real</p>
+        <p id="real" class="real">R$</p>
+        <img class="br" id="change-image" src="./img/usa.png" alt="">
+        <img class="us" src="./img/Vector.png" alt="">
+        <p class="real" id="euros">Dólar Americano</p>
+        <p class="real" id="dolar">US$</p>
+      </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
